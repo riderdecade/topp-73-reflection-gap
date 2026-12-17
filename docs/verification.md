@@ -10,7 +10,7 @@ Use Git, [Elan](https://github.com/leanprover/elan) and Python 3. From the direc
 python scripts/verify.py --cache
 ```
 
-On Unix, `bash scripts/verify.sh --cache` calls the same script using `python3`. On Windows a short checkout path helps with deep dependency paths. The first run needs network access to obtain the pinned packages and, with `--cache`, Mathlib's prebuilt artifacts. Omit `--cache` for an existing cache or to let Lake build missing dependencies from source.
+The wrapper `scripts/verify.sh --cache` runs the same script with the first compatible interpreter it finds among `python` and `python3`. [GitHub Actions](../.github/workflows/verify.yml) runs the wrapper after fetching Mathlib's cache on pushes and pull requests. On Windows a short checkout path helps with deep dependency paths. The first run needs network access to obtain the pinned packages and, with `--cache`, Mathlib's prebuilt artifacts. Omit `--cache` for an existing cache or to let Lake build missing dependencies from source.
 
 The underlying Lean commands also work without Python.
 
