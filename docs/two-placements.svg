@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306" role="img" aria-labelledby="title desc">
+  <title id="title">Two placements in the same triangle of height two</title>
+  <desc id="desc">Left, reflection about the altitude gives an exact cover. Right, two translated half-scale triangles leave the hatched region uncovered. The right-hand example is not an optimality claim.</desc>
+  <defs>
+    <g id="frame">
+      <path d="M-101 235L0 33L101 235Z" fill="none" stroke="#122b46" stroke-width="2.4" stroke-linejoin="round"/>
+      <g font-family="Georgia,serif" font-size="16" fill="#122b46" text-anchor="middle">
+        <text y="22">(0, 2)</text>
+        <text x="-101" y="257">(−1, 0)</text>
+        <text x="101" y="257">(1, 0)</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="800" height="306" rx="12" fill="#f7fafc"/>
+  <path d="M400 24V282" stroke="#cbd8df"/>
+  <g transform="translate(200 0)">
+    <path d="M-101 235L0 33V235Z" fill="#79c6bc"/>
+    <path d="M101 235L0 33V235Z" fill="#90b9ed"/>
+    <use href="#frame"/>
+    <path d="M0 33V235" stroke="#122b46" stroke-dasharray="6 4" stroke-width="1.7"/>
+    <path d="M-35 168Q0 125 35 168" fill="none" stroke="#122b46" stroke-width="2"/>
+    <path d="M37 170L26 165L34 158Z" fill="#122b46"/>
+    <g font-family="Georgia,serif" font-size="21" font-style="italic" text-anchor="middle" fill="#122b46">
+      <text x="-39" y="207">K</text>
+      <text x="39" y="207">σK</text>
+    </g>
+    <text y="287" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#122b46">σ(x, y) = (−x, y)</text>
+  </g>
+  <g transform="translate(600 0)">
+    <path d="M0 33L50.5 134L0 235L-50.5 134Z" fill="#fff4da"/>
+    <path d="M2 37L-6 45 M5.33 43.67L-16 65 M8.67 50.33L-26 85 M12 57L-36 105 M15.33 63.67L-46 125 M18.67 70.33L-48.67 137.67 M22 77L-45.33 144.33 M25.33 83.67L-42 151 M28.67 90.33L-38.67 157.67 M32 97L-35.33 164.33 M35.33 103.67L-32 171 M38.67 110.33L-28.67 177.67 M42 117L-25.33 184.33 M45.33 123.67L-22 191 M48.67 130.33L-18.67 197.67 M46 143L-15.33 204.33 M36 163L-12 211 M26 183L-8.67 217.67 M16 203L-5.33 224.33 M6 223L-2 231" stroke="#b88732" stroke-width="1"/>
+    <path d="M-101 235L-50.5 134L0 235Z" fill="#79c6bc"/>
+    <path d="M0 235L50.5 134L101 235Z" fill="#90b9ed"/>
+    <path d="M-50.5 134L0 235L50.5 134" fill="none" stroke="#122b46" stroke-width="1.8"/>
+    <use href="#frame"/>
+    <path d="M-50.5 178H44" stroke="#122b46" stroke-width="2"/>
+    <path d="M51 178L40 172V184Z" fill="#122b46"/>
+    <g font-family="Georgia,serif" font-size="21" font-style="italic" text-anchor="middle" fill="#122b46">
+      <text x="-50.5" y="212">L</text>
+      <text x="50.5" y="212">τL</text>
+    </g>
+    <text y="287" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#122b46">τ(x, y) = (x + 1, y)</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+name = "ReflectionGap"
+version = "0.1.0"
+description = "An area gap for two directly congruent tiles in tall isosceles triangles"
+license = "Apache-2.0"
+defaultTargets = ["ReflectionGap"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "ReflectionGap"
+
+[[lean_lib]]
+name = "Isoperimetric"
+srcDir = "third_party"
+globs = ["Isoperimetric.+"]
+
+[[lean_lib]]
+name = "MovingSofa"
+srcDir = "third_party"
+globs = ["MovingSofa.+"]
+
+[[lean_lib]]
+name = "JordanPick"
+srcDir = "third_party"
+globs = ["JordanPick.+"]

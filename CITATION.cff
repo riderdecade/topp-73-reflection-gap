@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Cite this software for the Lean formalization. Please cite the original problem and related proofs separately."
+title: "Forbidding Reflections Costs Positive Area in Tall Isosceles Triangles"
+type: software
+version: "0.1.0"
+authors:
+  - name: "ReflectionGap contributors"
+license: Apache-2.0
+keywords:
+  - congruent partitions
+  - geometric packing
+  - orientation-preserving isometries
+  - TOPP 73
+  - Lean 4
+references:
+  - type: report
+    title: "‘Congruent Partitions’ of Polygons – a Short Introduction"
+    authors:
+      - family-names: Nandakumar
+        given-names: "R."
+    year: 2010
+    url: "https://arxiv.org/abs/1002.0122v3"
+  - type: unpublished
+    title: "Near-perfect congruent partitions: connected and disconnected pieces (2010)"
+    authors:
+      - family-names: Kravatskiy
+        given-names: Alexey
+    year: 2026
+    notes: "Assisted by OpenAI Dot. SLOP manuscript on section 2(5)."
+    url: "https://github.com/alexlegeartis/MathNotSlop/blob/a1f1e76b22d87c1af0296d921d9e1a5e8791b2d5/results/geometry/nandakumar-near-perfect-connected-partitions/solution.md#L18-L53"
+  - type: unpublished
+    title: "Near-perfect congruent packings by connected pieces in dimension three and higher (2010)"
+    authors:
+      - family-names: Kravatskiy
+        given-names: Alexey
+    year: 2026
+    notes: "Assisted by OpenAI Dot. SLOP manuscript on the approximation alternative in section 2(6)."
+    url: "https://github.com/alexlegeartis/MathNotSlop/blob/7da43fbf7cedee208d5f90eacf41fd4690c6dd64/results/geometry/nandakumar-near-perfect-connected-d3/solution.md#L16-L47"
